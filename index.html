@@ -1,0 +1,305 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Flixora</title>
+  <link rel="stylesheet" href="style.css">
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+  <!-- ================= HEADER ================= -->
+  <header>
+    <div class="logo">Flixora</div>
+    <nav>
+      <ul>
+        <li><a href="#hero">Home</a></li>
+        <li><a href="#movies">Movies</a></li>
+        <li><a href="#coming">Coming Soon</a></li>
+      </ul>
+    </nav>
+    <div class="search-container">
+      <input type="text" id="searchInput" placeholder="Search movies...">
+    </div>
+  </header>
+
+  <!-- ================= HERO CAROUSEL ================= -->
+  <section id="hero" class="section">
+    <div class="carousel">
+      <div class="slide active">
+        <video src="videos/m1.mp4" muted autoplay loop></video>
+        <div class="slide-info">
+          <h3>Epic Adventure</h3>
+          <p>Experience the ultimate cinematic journey with Flixora.</p>
+        </div>
+      </div>
+      <div class="slide">
+        <img src="images/m2.jpg" alt="Hero 2">
+        <video src="videos/m2.mp4" muted autoplay loop></video>
+        <div class="slide-info">
+          <h3>Thrilling Action</h3>
+          <p>Feel the adrenaline with exclusive action-packed films.</p>
+        </div>
+      </div>
+      <div class="slide">
+        <img src="images/m3.jpg" alt="Hero 3">
+        <video src="videos/m3.mp4" muted autoplay loop></video>
+        <div class="slide-info">
+          <h3>Fantasy Worlds</h3>
+          <p>Step into incredible fantasy realms.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= MOVIES GRID ================= -->
+  <section id="movies" class="section">
+    <h2>All Movies</h2>
+    <div class="genre-filters">
+      <button data-genre="all" class="active">All</button>
+      <button data-genre="action">Action / Adventure</button>
+      <button data-genre="thriller">Thriller / Mystery</button>
+      <button data-genre="scifi">Sci-Fi / Fantasy</button>
+      <button data-genre="comedy">Comedy / Family / Animation</button>
+      <button data-genre="horror">Horror / Supernatural</button>
+    </div>
+
+    <div class="grid" id="movieGrid">
+
+      <!-- 9 Original Movies -->
+      <div class="card movie-card" data-genre="action" data-video="videos/m1.mp4">
+        <img src="images/m1.jpg" alt="Movie 1">
+        <div class="info-popup"><h3 class="movie-title">Avengers: Endgame</h3><div class="buttons"><button>Watch Trailer</button></div></div>
+      </div>
+
+      <div class="card movie-card" data-genre="action" data-video="videos/m2.mp4">
+        <img src="images/m2.jpg" alt="Movie 2">
+        <div class="info-popup"><h3 class="movie-title">Black Panther</h3><div class="buttons"><button>Watch Trailer</button></div></div>
+      </div>
+
+      <div class="card movie-card" data-genre="action" data-video="videos/m3.mp4">
+        <img src="images/m3.jpg" alt="Movie 3">
+        <div class="info-popup"><h3 class="movie-title">Iron Man</h3><div class="buttons"><button>Watch Trailer</button></div></div>
+      </div>
+
+      <div class="card movie-card" data-genre="thriller" data-video="videos/m4.mp4">
+        <img src="images/m4.jpg" alt="Movie 4">
+        <div class="info-popup"><h3 class="movie-title">Shutter Island</h3><div class="buttons"><button>Watch Trailer</button></div></div>
+      </div>
+
+      <div class="card movie-card" data-genre="scifi" data-video="videos/m5.mp4">
+        <img src="images/m5.jpg" alt="Movie 5">
+        <div class="info-popup"><h3 class="movie-title">The Matrix</h3><div class="buttons"><button>Watch Trailer</button></div></div>
+      </div>
+
+      <div class="card movie-card" data-genre="comedy" data-video="videos/m6.mp4">
+        <img src="images/m6.jpg" alt="Movie 6">
+        <div class="info-popup"><h3 class="movie-title">Free Guy</h3><div class="buttons"><button>Watch Trailer</button></div></div>
+      </div>
+
+      <div class="card movie-card" data-genre="comedy" data-video="videos/m7.mp4">
+        <img src="images/m7.jpg" alt="Movie 7">
+        <div class="info-popup"><h3 class="movie-title">Minions: The Rise of Gru</h3><div class="buttons"><button>Watch Trailer</button></div></div>
+      </div>
+
+      <div class="card movie-card" data-genre="horror" data-video="videos/m8.mp4">
+        <img src="images/m8.jpg" alt="Movie 8">
+        <div class="info-popup"><h3 class="movie-title">A Quiet Place Part II</h3><div class="buttons"><button>Watch Trailer</button></div></div>
+      </div>
+
+      <div class="card movie-card" data-genre="horror" data-video="videos/m9.mp4">
+        <img src="images/m9.jpg" alt="Movie 9">
+        <div class="info-popup"><h3 class="movie-title">It Chapter Two</h3><div class="buttons"><button>Watch Trailer</button></div></div>
+      </div>
+
+      <!-- 30 Additional Movies -->
+
+      <!-- Action / Adventure -->
+      <div class="card movie-card" data-genre="action" data-video="videos/johnwick4.mp4">
+        <img src="images/johnwick4.jpg" alt="John Wick 4">
+        <div class="info-popup"><h3 class="movie-title">John Wick: Chapter 4</h3><div class="buttons"><button>Watch Trailer</button></div></div>
+      </div>
+
+      <div class="card movie-card" data-genre="action" data-video="videos/extraction2.mp4">
+        <img src="images/extraction2.jpg" alt="Extraction 2">
+        <div class="info-popup"><h3 class="movie-title">Extraction 2</h3><div class="buttons"><button>Watch Trailer</button></div></div>
+      </div>
+
+      <div class="card movie-card" data-genre="action" data-video="videos/madmax.mp4">
+        <img src="images/madmax.jpg" alt="Mad Max">
+        <div class="info-popup"><h3 class="movie-title">Mad Max: Fury Road</h3><div class="buttons"><button>Watch Trailer</button></div></div>
+      </div>
+
+      <div class="card movie-card" data-genre="action" data-video="videos/darkknight.mp4">
+        <img src="images/darkknight.jpg" alt="The Dark Knight">
+        <div class="info-popup"><h3 class="movie-title">The Dark Knight</h3><div class="buttons"><button>Watch Trailer</button></div></div>
+      </div>
+
+      <div class="card movie-card" data-genre="action" data-video="videos/fast9.mp4">
+        <img src="images/fast9.jpg" alt="Fast & Furious 9">
+        <div class="info-popup"><h3 class="movie-title">Fast & Furious 9</h3><div class="buttons"><button>Watch Trailer</button></div></div>
+      </div>
+
+      <div class="card movie-card" data-genre="action" data-video="videos/blackadam.mp4">
+        <img src="images/blackadam.jpg" alt="Black Adam">
+        <div class="info-popup"><h3 class="movie-title">Black Adam</h3><div class="buttons"><button>Watch Trailer</button></div></div>
+      </div>
+
+      <div class="card movie-card" data-genre="action" data-video="videos/topgun.mp4">
+        <img src="images/topgun.jpg" alt="Top Gun">
+        <div class="info-popup"><h3 class="movie-title">Top Gun: Maverick</h3><div class="buttons"><button>Watch Trailer</button></div></div>
+      </div>
+
+      <!-- Thriller / Mystery -->
+      <div class="card movie-card" data-genre="thriller" data-video="videos/knivesout.mp4">
+        <img src="images/knivesout.jpg" alt="Knives Out">
+        <div class="info-popup"><h3 class="movie-title">Knives Out</h3><div class="buttons"><button>Watch Trailer</button></div></div>
+      </div>
+
+      <div class="card movie-card" data-genre="thriller" data-video="videos/glassonion.mp4">
+        <img src="images/glassonion.jpg" alt="Glass Onion">
+        <div class="info-popup"><h3 class="movie-title">Glass Onion: A Knives Out Mystery</h3><div class="buttons"><button>Watch Trailer</button></div></div>
+      </div>
+
+      <div class="card movie-card" data-genre="thriller" data-video="videos/tenet.mp4">
+        <img src="images/tenet.jpg" alt="Tenet">
+        <div class="info-popup"><h3 class="movie-title">Tenet</h3><div class="buttons"><button>Watch Trailer</button></div></div>
+      </div>
+
+      <div class="card movie-card" data-genre="thriller" data-video="videos/grayman.mp4">
+        <img src="images/grayman.jpg" alt="The Gray Man">
+        <div class="info-popup"><h3 class="movie-title">The Gray Man</h3><div class="buttons"><button>Watch Trailer</button></div></div>
+      </div>
+
+      <div class="card movie-card" data-genre="thriller" data-video="videos/murderorient.mp4">
+        <img src="images/murderorient.jpg" alt="Murder on Orient Express">
+        <div class="info-popup"><h3 class="movie-title">Murder on the Orient Express (2017)</h3><div class="buttons"><button>Watch Trailer</button></div></div>
+      </div>
+
+      <!-- Sci-Fi / Fantasy -->
+      <div class="card movie-card" data-genre="scifi" data-video="videos/everything.mp4">
+        <img src="images/everything.jpg" alt="Everything Everywhere">
+        <div class="info-popup"><h3 class="movie-title">Everything Everywhere All at Once</h3><div class="buttons"><button>Watch Trailer</button></div></div>
+      </div>
+
+      <div class="card movie-card" data-genre="scifi" data-video="videos/dune.mp4">
+        <img src="images/dune.jpg" alt="Dune">
+        <div class="info-popup"><h3 class="movie-title">Dune (2021)</h3><div class="buttons"><button>Watch Trailer</button></div></div>
+      </div>
+
+      <div class="card movie-card" data-genre="scifi" data-video="videos/avatar.mp4">
+        <img src="images/avatar.jpg" alt="Avatar 2">
+        <div class="info-popup"><h3 class="movie-title">Avatar: The Way of Water</h3><div class="buttons"><button>Watch Trailer</button></div></div>
+      </div>
+
+      <div class="card movie-card" data-genre="scifi" data-video="videos/starwars.mp4">
+        <img src="images/starwars.jpg" alt="Star Wars">
+        <div class="info-popup"><h3 class="movie-title">Star Wars: The Rise of Skywalker</h3><div class="buttons"><button>Watch Trailer</button></div></div>
+      </div>
+
+      <div class="card movie-card" data-genre="scifi" data-video="videos/matrix.mp4">
+        <img src="images/matrix.jpg" alt="Matrix">
+        <div class="info-popup"><h3 class="movie-title">The Matrix Resurrections</h3><div class="buttons"><button>Watch Trailer</button></div></div>
+      </div>
+
+      <div class="card movie-card" data-genre="scifi" data-video="videos/thor.mp4">
+        <img src="images/thor.jpg" alt="Thor Ragnarok">
+        <div class="info-popup"><h3 class="movie-title">Thor: Ragnarok</h3><div class="buttons"><button>Watch Trailer</button></div></div>
+      </div>
+
+      <div class="card movie-card" data-genre="scifi" data-video="videos/captainamerica.mp4">
+        <img src="images/captainamerica.jpg" alt="Captain America Civil War">
+        <div class="info-popup"><h3 class="movie-title">Captain America: Civil War</h3><div class="buttons"><button>Watch Trailer</button></div></div>
+      </div>
+
+      <!-- Comedy / Family / Animation -->
+      <div class="card movie-card" data-genre="comedy" data-video="videos/nezha.mp4">
+        <img src="images/nezha.jpg" alt="Nezha:2">
+        <div class="info-popup"><h3 class="movie-title">Nezha:2</h3><div class="buttons"><button>Watch Trailer</button></div></div>
+      </div>
+
+      <div class="card movie-card" data-genre="comedy" data-video="videos/jumanji.mp4">
+        <img src="images/jumanji.jpg" alt="Jumanji">
+        <div class="info-popup"><h3 class="movie-title">Jumanji: Welcome to the Jungle</h3><div class="buttons"><button>Watch Trailer</button></div></div>
+      </div>
+
+      <div class="card movie-card" data-genre="comedy" data-video="videos/iwant.mp4">
+        <img src="images/iwant.jpg" alt="I want to eat your pancreas">
+        <div class="info-popup"><h3 class="movie-title">I want to eat your pancreas</h3><div class="buttons"><button>Watch Trailer</button></div></div>
+      </div>
+
+      <div class="card movie-card" data-genre="comedy" data-video="videos/mitchells.mp4">
+        <img src="images/mitchells.jpg" alt="Mitchells">
+        <div class="info-popup"><h3 class="movie-title">The Mitchells vs. The Machines</h3><div class="buttons"><button>Watch Trailer</button></div></div>
+      </div>
+
+      <div class="card movie-card" data-genre="comedy" data-video="videos/sonic2.mp4">
+        <img src="images/sonic2.jpg" alt="Sonic 2">
+        <div class="info-popup"><h3 class="movie-title">Sonic the Hedgehog 2</h3><div class="buttons"><button>Watch Trailer</button></div></div>
+      </div>
+
+      <div class="card movie-card" data-genre="comedy" data-video="videos/spiderman.mp4">
+        <img src="images/spiderman.jpg" alt="Spider-Man">
+        <div class="info-popup"><h3 class="movie-title">Spider-Man: Into the Spider-Verse</h3><div class="buttons"><button>Watch Trailer</button></div></div>
+      </div>
+
+      <div class="card movie-card" data-genre="comedy" data-video="videos/paddington2.mp4">
+        <img src="images/paddington2.jpg" alt="Paddington 2">
+        <div class="info-popup"><h3 class="movie-title">Paddington 2</h3><div class="buttons"><button>Watch Trailer</button></div></div>
+      </div>
+
+      <!-- Horror / Supernatural -->
+      <div class="card movie-card" data-genre="horror" data-video="videos/until.mp4">
+        <img src="images/until.jpg" alt="Until Dawn">
+        <div class="info-popup"><h3 class="movie-title">Until Dwan</h3><div class="buttons"><button>Watch Trailer</button></div></div>
+      </div>
+
+      <div class="card movie-card" data-genre="horror" data-video="videos/monkey.mp4">
+        <img src="images/monkey.jpg" alt="The Monkey">
+        <div class="info-popup"><h3 class="movie-title">The Monkey</h3><div class="buttons"><button>Watch Trailer</button></div></div>
+      </div>
+
+      <div class="card movie-card" data-genre="horror" data-video="videos/conjuring3.mp4">
+        <img src="images/conjuring3.jpg" alt="The Conjuring 3">
+        <div class="info-popup"><h3 class="movie-title">The Conjuring: The Devil Made Me Do It</h3><div class="buttons"><button>Watch Trailer</button></div></div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ================= COMING SOON ================= -->
+  <section id="coming" class="section">
+    <h2>Coming Soon</h2>
+    <div class="grid">
+      <div class="card movie-card" data-genre="scifi" data-video="videos/coming1.mp4">
+        <img src="images/coming1.jpg" alt="Dune: Part Two">
+        <div class="info-popup"><h3 class="movie-title">Dune: Part Two</h3><div class="buttons"><button>Watch Trailer</button></div></div>
+      </div>
+      <div class="card movie-card" data-genre="scifi" data-video="videos/coming2.mp4">
+        <img src="images/coming2.jpg" alt="Avatar 3">
+        <div class="info-popup"><h3 class="movie-title">Avatar 3</h3><div class="buttons"><button>Watch Trailer</button></div></div>
+      </div>
+      <div class="card movie-card" data-genre="action" data-video="videos/tron.mp4">
+        <img src="images/tron.jpg" alt="Tron:Ares">
+        <div class="info-popup"><h3 class="movie-title">Tron: Ares</h3><div class="buttons"><button>Watch Trailer</button></div></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= VIDEO MODAL ================= -->
+  <div id="videoModal">
+    <div class="modal-content">
+      <span id="closeModal">&times;</span>
+      <video id="videoPlayer" controls></video>
+    </div>
+  </div>
+
+  <!-- ================= FOOTER ================= -->
+  <footer>
+    <p>© <span id="year"></span> Flixora. All Rights Reserved.</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
